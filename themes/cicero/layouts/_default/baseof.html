@@ -7,5 +7,9 @@
         {{ block "main" . }}{{ end }}
         </div>
         {{ partial "footer.html" . }}
+        {{- if .Site.Params.debugSite }}
+        ==>{{ .Page | jsonify }}<br/>
+        ==>{{ .Site.Menus.main.ByWeight | jsonify (dict "prefix" "<br/>" "indent" "  ") }}
+        {{ end -}}
     </body>
 </html>

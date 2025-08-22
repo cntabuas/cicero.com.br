@@ -6,12 +6,12 @@
     {
       "label": "tailwindcss (watch mode)",
       "type": "shell",
-      "command": "tailwindcss -v -i ./themes/nacional/assets/css/tailwind.css -o ./themes/nacional/assets/css/main.css --watch"
+      "command": "tailwindcss -v -i ./themes/cicero/assets/css/tailwind.css -o ./themes/cicero/assets/css/main.css --watch"
     },
     {
       "label": "tailwindcss",
       "type": "shell",
-      "command": "tailwindcss -v -i ./themes/nacional/assets/css/tailwind.css -o ./themes/nacional/assets/css/main.css"
+      "command": "tailwindcss -v -i ./themes/cicero/assets/css/tailwind.css -o ./themes/cicero/assets/css/main.css"
     },
     {
       "label": "hugo dev",

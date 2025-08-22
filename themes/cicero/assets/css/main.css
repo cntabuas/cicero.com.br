@@ -1415,10 +1415,6 @@ select {
   margin-inline-start: 0.5rem;
 }
 
-.mt-1 {
-  margin-top: 0.25rem;
-}
-
 .mt-2 {
   margin-top: 0.5rem;
 }
@@ -1459,6 +1455,10 @@ select {
   height: 0.875rem;
 }
 
+.h-6 {
+  height: 1.5rem;
+}
+
 .w-1\/6 {
   width: 16.666667%;
 }
@@ -1469,6 +1469,10 @@ select {
 
 .w-3\.5 {
   width: 0.875rem;
+}
+
+.w-6 {
+  width: 1.5rem;
 }
 
 .w-full {
@@ -1521,6 +1525,10 @@ select {
 
 .gap-8 {
   gap: 2rem;
+}
+
+.gap-16 {
+  gap: 4rem;
 }
 
 .rounded {
@@ -1611,6 +1619,16 @@ select {
 .py-6 {
   padding-top: 1.5rem;
   padding-bottom: 1.5rem;
+}
+
+.px-8 {
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.px-20 {
+  padding-left: 5rem;
+  padding-right: 5rem;
 }
 
 .pl-4 {
